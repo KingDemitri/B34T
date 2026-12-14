@@ -1,0 +1,12 @@
+build/
+build-*/
+testout/
+renders/
+*.wav
+*.mp3
+*.flac
+*.raw
+*.ogg
+*.wv
+*.mid
+.DS_Store
